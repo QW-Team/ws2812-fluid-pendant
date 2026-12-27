@@ -1,0 +1,20 @@
+# PlatformIO / ESP-IDF build output
+.pio/
+.vscode/
+sdkconfig
+sdkconfig.old
+*.bin
+*.elf
+*.map
+*.o
+*.a
+*.exe
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
